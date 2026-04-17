@@ -1,0 +1,47 @@
+# Output/Results
+output/
+*/output/
+reply_mirror_pkg/output/
+
+# Environment files with secrets
+*.env
+reply_mirror_pkg/.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+build/
+dist/
+wheels/
+*.egg
+
+# Virtual environments
+.venv/
+*/.venv/
+reply_mirror_pkg/.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Large datasets - do NOT commit
+1984+-+train/
+Blade+Runner+-+train/
+Brave+New+World+-+train/
+Brave+New+World+-+validation/
+Deus+Ex+-+train/
+Deus+Ex+-+validation/
+The+Truman+Show+-+train/
+The+Truman+Show+-+validation/
+
+# Archive files (generated)
+*.zip
+
+# Problem statement PDF
+*.pdf

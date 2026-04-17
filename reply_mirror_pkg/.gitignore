@@ -1,0 +1,11 @@
+# Environment files with secrets
+.env
+
+# Virtual environments
+.venv/
+
+# Output/Results
+output/
+
+# Archive (generated, not source)
+Archive.zip
