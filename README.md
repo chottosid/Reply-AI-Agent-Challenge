@@ -1,4 +1,4 @@
-# Reply Mirror 🕵️
+# Reply AI Agents Challenge
 
 A fraud detection system built for the Reply AI Agent Challenge. Think of it as a team of detective agents working together to spot suspicious transactions.
 
